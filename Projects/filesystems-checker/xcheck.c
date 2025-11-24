@@ -253,7 +253,7 @@ int main(int argc, char *argv[]){
     bool inumInUse[NINODES] = {false};
     inumInUse[1] = true;
     for (int i = 2; i < NINODES; i++){
-        struct dinode *currInode = getInodeByInum(xshort(i));
+        struct dinode *currInode = getInodeByInum(i);
         if (currInode->type != 0){
             inumInUse[i] = true;
         }
