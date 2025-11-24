@@ -1,4 +1,4 @@
-typedef unsigned char u8
+typedef unsigned char u8;
 
 #define NINODES     200
 #define INODESTART  32
